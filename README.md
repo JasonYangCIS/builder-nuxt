@@ -20,6 +20,12 @@ yarn install
 bun install
 ```
 
+Create a `.env` file with your Builder.io Public API Key:
+
+```bash
+BUILDER_API_KEY=your-public-api-key
+```
+
 ## Development Server
 
 Start the development server on `http://localhost:3000`:
@@ -73,3 +79,7 @@ bun run preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+## Builder.io Pages
+
+Pages authored in Builder.io are served through the catch-all route at `app/pages/[...slug].vue`, which fetches the matching entry from the `page` model and renders it with `<Content>`. See the [Builder.io Vue/Nuxt integration guide](https://www.builder.io/c/docs/integrating-builder-pages) for details.
